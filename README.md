@@ -1,5 +1,7 @@
 # grove
 
+![Vibe-Coded](https://img.shields.io/badge/Pure-vibe%20coded-FFD60A?style=for-the-badge&labelColor=222)
+
 Minimal TUI for git worktrees and branches. TypeScript, Bun, zero runtime deps.
 
 ## Run
